@@ -10,7 +10,7 @@ I am an Information Technology undergraduate at Cebu Technological University �
 ## 🚀 About Me
 - 🎓 **Currently:** BSIT Student (Expected graduation: July 2027)
 - 💼 **Experience:** Building client service & inventory systems, ML pipelines, and biometric systems.
-- 🏆 **Achievement:** Top 4, Philippine Start-up Challenge (PSC XI) - DICT Region VII, 2026
+- 🏆 **Achievement:** Top 4 Overall (from Top 25 Finalists), Philippine Start-up Challenge (PSC XI) - DICT Region VII, 2026
 - 🤖 **AI-Assisted Development:** Experienced with Claude Code, Codex, and OpenCode (all output reviewed and tested).
 - 📫 **How to reach me:** [macahibaglloyd@gmail.com](mailto:macahibaglloyd@gmail.com)
 
